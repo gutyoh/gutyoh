@@ -21,7 +21,6 @@ I am also skilled in technical writing and contribute to tech blog publications,
 
 ## My GitHub stats
 
-| <img align="center" src="https://github-readme-stats.vercel.app/api?username=gutyoh&show_icons=true&hide_border=true" /> | <img align="center" src="https://github-readme-streak-stats.herokuapp.com?user=gutyoh&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=7EDDCF&fire=7EDDCF" /> |
-| ------------------------------------------------------------ | ------------------------------------------------------------ |
+<img src="https://github-readme-streak-stats.herokuapp.com?user=gutyoh&hide_border=true&date_format=M%20j%5B%2C%20Y%5D&ring=7EDDCF&fire=7EDDCF" alt="GitHub streak">
 
 ![](https://komarev.com/ghpvc/?username=gutyoh&color=brightgreen)
